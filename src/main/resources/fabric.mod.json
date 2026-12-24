@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kuschel",
+  "version": "${version}",
+  "name": "Kuschel-Client",
+  "description": "Gemuetlicher Kinderzimmer-Client",
+  "environment": "client",
+  "entrypoints": { "client": ["de.kuschel.KuschelClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
